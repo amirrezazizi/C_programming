@@ -1,0 +1,26 @@
+# Compiled executables and build output
+/build/
+/*.out
+*.exe
+*.o
+*.a
+*.so
+
+# Debugging
+*.dSYM/
+.gdb_history
+
+# Editor and IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.bak
+
+# OS-generated files
+.DS_Store
+Thumbs.db
